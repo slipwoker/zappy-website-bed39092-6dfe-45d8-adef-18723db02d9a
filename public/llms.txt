@@ -1,0 +1,57 @@
+# Anatomya — Generative Engine Optimization Map
+
+> A fitness education business.
+
+---
+
+## Pages
+
+### Home
+https://anatomya-bed39092.zappy5.app
+Discover expert personal training gyms that delivers real results. Transform your anatomy knowledge today!
+
+### Training Programs
+https://anatomya-bed39092.zappy5.app/services
+Professional level 2 gym instructor online programs and personal training gyms courses designed to master anatomy education.
+
+### About
+https://anatomya-bed39092.zappy5.app/about
+Learn about Anatomya's mission to provide exceptional personal fitness trainer education focused on muscle function and bone force.
+
+### Contact
+https://anatomya-bed39092.zappy5.app/contact
+Contact Anatomya for personal training gyms education inquiries. Enroll in our level 2 gym instructor online programs today.
+
+## Legal & Policy
+
+### Privacy Policy
+https://anatomya-bed39092.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://anatomya-bed39092.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://anatomya-bed39092.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Anatomya
+Anatomya is a business in the fitness education industry.
+
+## Target Audience
+students studying in the gym instructor course
+
+## Industry
+fitness education
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://anatomya-bed39092.zappy5.app/sitemap.xml
+- **Robots.txt**: https://anatomya-bed39092.zappy5.app/robots.txt
